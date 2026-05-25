@@ -1,0 +1,25 @@
+[package]
+name = "slither-ai"
+version = "0.1.0"
+edition = "2021"
+description = "AI-enhanced static analysis for Solidity smart contracts"
+authors = ["0xTorielle"]
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/0xTorielle/slither-ai"
+
+[[bin]]
+name = "slither-ai"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+walkdir = "2"
+colored = "2"
+thiserror = "1"
+
+[dev-dependencies]
+tempfile = "3"
